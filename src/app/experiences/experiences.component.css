@@ -1,9 +1,9 @@
-
 .description {
   font-size: 1.1em;
 }
 
-.years, .duration {
+.years,
+.duration {
   font-size: 0.8em;
   margin-top: 1.2vw;
   margin-right: 1em;
@@ -25,8 +25,14 @@
   font-weight: bold;
 }
 
-.contact, attestation {
+.contact,
+attestation {
   margin-bottom: 1em;
+}
+
+.contact a,
+.attestation a {
+  margin-left: 1em;
 }
 
 .header {
