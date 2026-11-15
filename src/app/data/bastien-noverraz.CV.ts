@@ -436,8 +436,13 @@ export const CV: any = {
       from: new Date(2024, 6),
       to: Date.now(),
       doesNotCount: true,
-      title: "Voyage / Année sabatique",
-      description: "Certaines personnes mettent de l'argent de côté pour s'acheter une maison ou une voiture. Je préfère utiliser cet argent pour m'acheter du temps, faire des voyages, découvrir de nouveaux sports et hobbies. Pas de chômage durant cette période.",
+      title: "Voyage / Année sabatique / Centre sportif de Leysin",
+      description: `
+          Certaines personnes mettent de l'argent de côté pour s'acheter une maison ou une voiture.
+          Je préfère utiliser cet argent pour m'acheter du temps, faire des voyages, découvrir de nouveaux sports et hobbies.
+          Pas de chômage durant cette période.
+          Travail à l'heure comme animateur au centre sportif de Leysin.
+        `,
       abilities: [],
     },
     {
