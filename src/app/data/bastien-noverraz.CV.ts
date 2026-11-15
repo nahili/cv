@@ -243,33 +243,6 @@ export const CV: any = {
       ],
     },
     {
-      name: "SQL",
-      description:
-        "Langage pour communiquer avec une base de donnée relationnelle.",
-      icon: "",
-      context: ["backend"],
-      style: "lang",
-      level: 4,
-      projects: [
-        {
-          where: "PMU",
-          what: "Backend du site web mobile, backend de l'outil des RH.",
-        },
-        {
-          where: "TL",
-          what: "Backend du logiciel Synthese en MySQL : débogage et administration.",
-        },
-        {
-          where: "OpenIT",
-          what: "Backend du logiciel Synthese en MySQL/MariaDB : débogage et administration.",
-        },
-        {
-          where: "HEIG-VD",
-          what: "Backend du logiciel Ezechiel en SQL (MySql, sqlite).",
-        },
-      ],
-    },
-    {
       name: "GNU/Linux",
       description:
         "OS parfait pour un serveur en production de part sa stabilité et sa gestion de versions.",
