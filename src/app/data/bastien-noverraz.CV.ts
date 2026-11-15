@@ -22,7 +22,7 @@ export const CV: any = {
     email: "bastien.noverraz@gmail.com",
     phone: "Sur demande",
     linkedin: "bastien-noverraz-8a13ba26",
-    address: "Champéry",
+    address: "1854 Leysin",
   },
   abilities: [
     {
@@ -120,6 +120,21 @@ export const CV: any = {
         {
           where: "Note",
           what: "Ce langage me plait particulièrement et je serais heureux de pouvoir m'investir dedans.",
+        },
+      ],
+    },
+    {
+      name: "AI",
+      description:
+        "Outils autour des algorithmes de diffusion stable",
+      icon: "",
+      context: ["AI", "backend"],
+      style: "tool",
+      level: 2,
+      projects: [
+        {
+          where: "Personnel",
+          what: "Utilisation de ComfyUI pour la génération locale de modèles en 3D et modification d'images.",
         },
       ],
     },
@@ -421,8 +436,8 @@ export const CV: any = {
       from: new Date(2024, 6),
       to: Date.now(),
       doesNotCount: true,
-      title: "Voyage",
-      description: "Voyage en Europe",
+      title: "Voyage / Année sabatique",
+      description: "Certaines personnes mettent de l'argent de côté pour s'acheter une maison ou une voiture. Je préfère utiliser cet argent pour m'acheter du temps, faire des voyages, découvrir de nouveaux sports et hobbies. Pas de chômage durant cette période.",
       abilities: [],
     },
     {
